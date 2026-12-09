@@ -55,3 +55,9 @@
   to = "https://wiki.weecology.org/docs/lab-policy-procedures/code-of-conduct"
   status = 301
   force = true
+
+[[redirects]]
+  from = "https://www.weecology.org/wal"
+  to = "https://docs.google.com/spreadsheets/d/1jt4sMYi-YHou3gViIdVklXvlrWVP_Qq6ziiPkmaqElw/edit?gid=0#gid=0"
+  status = 302
+  force = true
